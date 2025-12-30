@@ -1,0 +1,27 @@
+# --- 必须忽略的垃圾文件夹 (体积巨大且自动生成) ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.idea/
+.vs/
+.gradle/
+
+# --- 必须忽略的具体文件 ---
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+*.v2
+*.vsconfig
+*.DotSettings.user
+
+# --- 忽略打包出来的游戏包 (Package文件夹) ---
+Package/
+Stage/
+
+# --- 忽略 Windows 快捷方式 ---
+*.lnk
+*- 快捷方式.lnk
